@@ -1,1 +1,3 @@
-Data/fluxSlow_Cut6562p8-8p0_P100_VTAll.npy
+convol.py
+fast_convol.py
+*.pdf
