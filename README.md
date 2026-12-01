@@ -77,8 +77,10 @@ The data is **not included** in this repository.
 
 Each spectrum is represented as 11 windows of 200 pixels centered on diagnostic lines (Si IV, H, He I, He II, Si III), giving an input of shape `(200, 11)`. Paths to the data are set in `OOD/config.py`.
 
+> **Note:** the notebooks were developed with a different folder layout, so some relative paths may need to be adjusted
+
+
 ## Acknowledgments
 
 This work was carried out in collaboration with OCEANS, CCTVal and IFA-UV.
 
-> **Note:** the notebooks were developed with a different folder layout, so some relative paths may need to be adjusted
